@@ -1,0 +1,1 @@
+<a href="https://github.com/woodendoors7/MinecraftStatusPinger/">Home</a> — <a href="https://www.npmjs.com/package/minecraftstatuspinger">NPM</a> — <a href="https://github.com/woodendoors7/">woodendoors7</a> — <a href="https://floppa.hair">Website</a>
