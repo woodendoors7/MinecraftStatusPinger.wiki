@@ -1,1 +1,0 @@
-<kbd><a href="https://github.com/woodendoors7/MinecraftStatusPinger">GitHub</a></kbd> <kbd><a href="https://npmjs.com/MinecraftStatusPinger">NPM</a></kbd> 
